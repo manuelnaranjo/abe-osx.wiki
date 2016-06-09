@@ -6,8 +6,8 @@ Instructions for building linaro on OSX (WIP)
     brew install coreutils
 
     cp $(find /usr/local -name git-new-workdir) /usr/local/bin/
-    rm -rf `which md5sum` 
-    ln -s `which gmd5sum` /usr/local/bin/md5sum
+    cp `which gmd5sum` /usr/local/bin/md5sum
+    cp `which greadlink` /usr/local/bin/readlink
 
     git clone https://github.com/manuelnaranjo/abe-osx.git abe
 
